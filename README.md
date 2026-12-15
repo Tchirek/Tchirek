@@ -14,7 +14,7 @@ root@tchirek:~# tchirek repo list --table
  | <a href="https://github.com/Tchirek/pr1nt">Tchirek/pr1nt</a>                  | Ruaaast print station moonlighting for my print shop           |
  | <a href="https://github.com/Tchirek/lizai-ZUSN-bianshang-fanghao" aria-label="Tchirek/lizai-ZUSN-bianshang-fanghao">Tchirek/lizai-ZUSN-bianshang…</a>  | Mraowww. Where do I even begin...                              |
  | <a href="https://github.com/Tchirek/astro-twenty-ten">Tchirek/astro-twenty-ten</a>       | I first heard of WordPress when it was already outdated        |
- | <a href="https://github.com/Tchirek/course2md-web">Tchirek/course2md-web</a>          | Made this because everything needs an LLM              |
+ | <a href="https://github.com/Tchirek/course2md-web">Tchirek/course2md-web</a>          | Made this because everything needs an LLM                      |
  | <a href="https://github.com/Tchirek/sicnu-webforms-fix">Tchirek/sicnu-webforms-fix</a>     | NO LODOP (&gt;_&lt;)                                                 |
  |================================|================================================================|
 root@tchirek:~# cryptsetup luksFormat /dev/nvme0n1p2▍
